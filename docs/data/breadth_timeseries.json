@@ -1670,5 +1670,24 @@
     "up_25pct_month_count": 136,
     "down_25pct_month_count": 19,
     "up_down_volume_ratio": 1.477
+  },
+  {
+    "date": "2026-12-04",
+    "total_symbols": 2963,
+    "advances": 1268,
+    "declines": 1651,
+    "unchanged": 44,
+    "ad_ratio": 0.768,
+    "pct_above_50dma": 0.03,
+    "pct_above_150dma": null,
+    "pct_above_200dma": null,
+    "new_highs_count": 163,
+    "new_lows_count": 169,
+    "up_4pct_count": 118,
+    "down_4pct_count": 92,
+    "net_4pct": 26,
+    "up_25pct_month_count": 128,
+    "down_25pct_month_count": 21,
+    "up_down_volume_ratio": 2.549
   }
 ]
